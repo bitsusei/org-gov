@@ -1,0 +1,114 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<constitution xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../schemas/constitution.xsd" version="0" created="2026-12-20" pullRequest="1">
+	<body>
+		<preamble>
+			<p>This Constitution establishes the Organizational Architecture of the <b><i>Bitsusei Foundation</i></b> as the foundational framework governing the entire scope for the entire Organizational Architecture. This shall act as a normative extension from the Organization Charter, with the objectives to enhance and balance administrative and executive effectiveness and efficiencies, and to cooperate with the fellow Members, Participants and Stakeholders.</p><!-- The Organization Charter is usually a separate legal document directed by the registering government. This is not a government, but any attempts could be made to maximally attain the objectives, even experimental. -->
+		</preamble>
+		<article title="Structures and Establishment">
+			<content>
+				<p>The Governing System consists of Governing Bodies and Governing Executive Systems. The Governing Bodies are directly associated with and accountable for the organizational roles, including but not limited to the Director Board. Execution Framework Proposals (EFPs) make decisions and operate procedures; Executive Policy Charters (EPCs) settle Policies, Rules and Regulations; Executive Research Dossiers (ERDs) are Governing Researches which shall be made.</p>
+				<p>On the whole, Governing Executive Systems maintain their own Roles and Purposes without overlaps; and one may hierarchize the other; specific definitions shall be made in their corresponding EPCs.</p>
+				<p>A Proposal or a Charter may directly inherit another one from another Governing System, when both Systems share the same mandatory features and functionalities</p><!-- EPC: in an inheritance, alignments of Things to this System shall be declared in the same Proposal. -->
+				<p>The Governing Bodies may initiate Executive Advice (EA) for provisional or possibly permanent executions for the Governing System.</p><!-- Whether and how an EA shall be made, like as an Executive Directive (ED) or in any possible forms, shall be guided by EPC. -->
+				<p>Supplementary Appendix Streams (SASs) may be proposed for normative and advisory reference and information.</p><!-- For example, systems like Community Standards and Guidelines (CSG) and Execution Standards Compilation (ESC) may be established by EPC. EPCs and EFPs may declare anything to be normative, but the strength decreases with the hierarchy. -->
+				<p>This Constitution and underlying Governing Systems shall uphold the supreme authority.</p>
+				<p>Jurisdiction of this Constitution shall always be covered under international regulations. All acts in local areas shall also be covered under respective local jurisdictions.</p><!-- This could be in EPC instead? -->
+			</content>
+		</article>
+		<article title="Governing Bodies">
+			<content>
+				<p>Members of the Bodies hold Roles in Governance of this Constitution, with certain obligations and liabilities depending on their Powers and Permissions. The Bodies hold authority over this Constitution.</p>
+				<p>The Director Board of the Organization holds supreme authority via a Governing Board in this Constitution.</p>
+				<p>Any Governing Bodies maintain obligations to be accountable for the Members, Participants and Stakeholders. No one shall abuse their Powers and Permissions for reasonably maleficent intents or conflicts of interests.</p>
+			</content>
+			<section title="Governing Board">
+				<content>
+					<p>A Governing Board and guides the Governing Council for administration and operation.</p>
+					<p>An Executive Leadership holds authority over the Executives. The Executive Leadership shall be appointed by the Director Board without participation of Community.</p>
+					<p>An optional Chief Governance Officer may be appointed to cooperate with the Leadership in ensuring compliance with this Constitution and underlying EFPs and EPCs.</p>
+					<p>Within this Board, a Supreme Governing Group shall be formed jointly by an Executive Leadership and a Chief Governance Officer; amendments and interpretations of this Constitution must be approved by the Supreme Governing Group.</p>
+				</content>
+			</section>
+			<section title="Governing Council">
+				<content>
+					<p>A Governing Council discusses and votes Proposals being drafted or passed.</p>
+					<p>The Council oversee the Community via Process of EFPs.</p>
+				</content>
+			</section>
+			<section title="Governing Executive Committee">
+				<content>
+					<p>A Governing Executive Committee supervises the Governing Council.</p>
+					<p>Members of the Committee shall be elected and appointed from the Council.</p>
+					<p>The Committee may also discuss Proposals during discussions in the Council.</p>
+					<p>The Committee votes passed Proposals by the Council for Ratification, which accords to the results of voting in the Council.</p>
+				</content>
+			</section>
+		</article>
+		<article title="Directorial Branch">
+			<content>
+				<p>Most governing acts by the Governing Bodies are under the Directorial Branch.</p>
+			</content>
+			<section title="Process of Execution Framework Proposals (EFPs)">
+				<content>
+					<p>Execution Framework Proposals (EFPs) are the primary Executive operations in Governance, objectively driven by Community.</p>
+					<p>EFPs are formal procedures to Executions in this Constitution; they may provide standards, methods, and structured execution plans, including but not limited to strategies, projects, guidelines and advice.</p>
+					<p>In the Executive and Governing levels, EFPs shall outline how a project, procedure or initiative will be executed, managed, and monitored to achieve its objectives, or, explain or define a certain mechanism which would be applied onto this Constitution, or, behave as a governing procedure for other purposes of EFPs.</p>
+					<p>Any Participant or Member of this Constitution maintain the Rights to initiate EFPs, which shall potentially make changes to or affect any Part of the entire Architecture.</p>
+					<p>An EFP may potentially represent stances of the Governing Bodies or the Organization as a whole by any means regardless.</p>
+					<p>An EFP to initiations or amendments to an EPC shall be proposed via this Process; a submission of the corresponding EPC must be enclosed jointly for Process of EPCs; the body of EFP of EPC must only contain non-normative information to the EPC while the main, normative body of the EPC remains in the main file of it.</p>
+					<p>An EFP to initiations to an ERD shall be proposed via this Process; the EFP shall optionally appoint Members of the Community for the ERD.</p>
+					<!-- Whenever a EFP being Standards and Specifications for the Project, it shall be submitted to Execution Standards Compilation (ESC). -->
+				</content>
+			</section>
+			<section title="Process of Executive Policy Charters (EPCs)">
+				<content>
+					<p>Executive Policy Charters (EPCs) are formal authoritative forms of Policies, Rules and Regulations in this Constitution; they shall be led by Governing Bodies; they may also establish organizational principles, governance structures, and policies.</p>
+					<p>EPCs may be iterated by versions in different Streams of EPCs.</p>
+					<!-- Whenever an EPC being Policies, Rules and Regulations for the Community, it shall be submitted to Community Standards and Guidelines (CSG). -->
+					<p>All Participants and Members shall adhere to the EPCs whenever their designated administrative scope and obligations are applicable.</p>
+				</content>
+			</section>
+			<section title="Executive Advice (EA)">
+				<content>
+					<p>Whenever any Executive Advice (EA) is proposed by the Governing Board, it shall be self-ratified.</p>
+					<p>Whenever any EA affects this Constitution, an EFP or a EPC, a definite time limit must be declared; otherwise, the limit may be omitted.</p><!-- Likely not a must -->
+					<p>In general, any EA shall not affect this Constitution.</p>
+				</content>
+			</section>
+		</article>
+		<article title="Managerial Branch">
+			<content>
+				<p>The Managerial Branch is responsible for administrative operations in this Constitution.</p>
+				<p>Community Moderators may be elected from Community and appointed by the Governing Bodies to aid in moderation of Community.</p>
+			</content>
+		</article>
+		<article title="Investigative Branch">
+			<content>
+				<p>Appointed members and voluntary participants shall conduct researches and investigations as per a corresponding ratified Executive Research Dossier (ERD).</p>
+			</content>
+			<section title="Process of Executive Research Dossiers (ERDs)">
+				<content>
+					<p>Executive Research Dossiers (ERDs) are structured summaries or compilations of research findings, insights, and recommendations to provide high-level overviews of research foundations, and shall provide suggestions and advice to governing operations.</p>
+					<p>ERDs are filed by Topics of Researches, sequential by stages or times in Streams.</p>
+				</content>
+			</section>
+		</article>
+		<article title="Participation of Community">
+			<content>
+				<p>All Members of Community maintain the rights to supervise the Governing Bodies through participation and discussion in administrative activities.</p>
+				<p>In cases of dereliction of duty by the Governing Bodies, Community may challenge individuals through corresponding procedures defined in EPCs.</p>
+			</content>
+		</article>
+		<article title="Amendment Process">
+			<content>
+				<p>This Constitution shall be amended only by extraordinary consensus for Ratification from the Supreme Governing Group.</p>
+				<p>The Governing Council, whenever Members shall deem it necessary, shall propose an iterated Version of this Constitution with all Amendments to be made in a Version.</p>
+			</content>
+		</article>
+		<article title="Archival and Transparency">
+			<content>
+				<p>All governing resources such as iterations of this Constitution and the Executive Systems, must preserve historical versions for transparency . All amendments and archives must be publicly documented.</p>
+			</content>
+		</article>
+	</body>
+</constitution>
